@@ -32,9 +32,9 @@ describe('applyLocale 實際換字', () => {
     expect(
       document.querySelector('meta[property="og:locale"]')!.getAttribute('content'),
     ).toBe('en_US')
-    // 屬性翻譯（placeholder）也要換
-    expect(document.getElementById('sub-email')!.getAttribute('placeholder')).toBe(
-      en['subscribe.emailPlaceholder'],
+    // 屬性翻譯（aria-label）也要換
+    expect(document.getElementById('navToggle')!.getAttribute('aria-label')).toBe(
+      en['nav.toggleAria'],
     )
     // 含 HTML 的值用 innerHTML 套用，標籤保留
     expect(document.querySelector('[data-i18n="hero.tagline"]')!.innerHTML).toContain('<br>')
