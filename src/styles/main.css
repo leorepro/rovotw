@@ -1298,3 +1298,14 @@ img { max-width: 100%; height: auto; display: block; }
 
   .carousel-thumbs button { width: 64px; height: 42px; }
 }
+
+/* 左上角 TITANSOFT 標誌：與 GO Jira 官網一致（標誌｜站名） */
+.ts-brand{display:flex;align-items:center;gap:10px;flex-shrink:0;min-width:0}
+.ts-logo{display:inline-flex;align-items:center;color:#101214;transition:opacity .15s}
+.ts-logo:hover{opacity:.65}
+.ts-logo svg{height:14px;width:auto;display:block}
+.ts-brand .ts-sep{width:1px;height:18px;background:#c7cad1;flex:none}
+@media (max-width:640px){.ts-brand{gap:8px}.ts-logo svg{height:13px}.ts-brand .ts-sep{height:16px}}
+.nav-links a,.nav-cta{white-space:nowrap}
+@media (min-width:1024px) and (max-width:1180px){.ts-brand .ts-sep,.ts-brand .nav-logo{display:none}}
+@media (max-width:640px){.ts-brand .nav-logo{font-size:16px}}
