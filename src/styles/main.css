@@ -1309,3 +1309,9 @@ img { max-width: 100%; height: auto; display: block; }
 .nav-links a,.nav-cta{white-space:nowrap}
 @media (min-width:1024px) and (max-width:1180px){.ts-brand .ts-sep,.ts-brand .nav-logo{display:none}}
 @media (max-width:640px){.ts-brand .nav-logo{font-size:16px}}
+
+/* 左上角「‹ GO Jira」返回官網按鈕：TITANSOFT ｜ ‹ GO Jira  站名 */
+.gj-back{display:inline-flex;align-items:center;gap:3px;height:28px;padding:0 11px 0 7px;border-radius:999px;background:#e9f2ff;color:#0c66e4;font-size:13px;font-weight:700;letter-spacing:.01em;line-height:1;text-decoration:none;white-space:nowrap;flex:none;transition:background-color .15s,color .15s}
+.gj-back:hover{background:#cce0ff;color:#0055cc;text-decoration:none}
+.gj-back svg{width:14px;height:14px;flex:none}
+@media (max-width:640px){.ts-brand .ts-logo,.ts-brand .ts-sep{display:none}.gj-back{height:26px;font-size:12px}}
